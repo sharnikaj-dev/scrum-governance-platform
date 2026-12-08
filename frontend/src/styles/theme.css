@@ -1,0 +1,741 @@
+/* ==========================================================================
+   ScrumGuard · Immersive Midnight Theme
+   Black canvas · electric yellow · soft lavender
+   Loaded after app.css so it can restyle the shared design system.
+   ========================================================================== */
+
+html {
+  background: #07060c;
+}
+
+/* --- Shell, top bar and navigation -------------------------------------- */
+.topbar {
+  background: rgba(9, 7, 15, 0.78);
+  border-bottom: 1px solid rgba(199, 182, 255, 0.12);
+  box-shadow: 0 18px 40px -32px rgba(0, 0, 0, 1);
+  backdrop-filter: blur(22px) saturate(140%);
+}
+
+.brand__mark {
+  color: #14101f;
+  background: linear-gradient(140deg, #ffe36e 0%, #f4d44d 48%, #c7b6ff 100%);
+  box-shadow:
+    0 12px 26px -12px rgba(244, 212, 77, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.brand__text strong {
+  background: linear-gradient(92deg, #fff8dd 0%, #f4d44d 52%, #c7b6ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.brand__text small {
+  color: #8d80a9;
+}
+
+.nav-tabs {
+  background: rgba(20, 16, 32, 0.72);
+  border-color: rgba(199, 182, 255, 0.12);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.025);
+}
+
+.nav-tab {
+  color: #a89cc4;
+}
+
+.nav-tab:hover {
+  color: #f0eaff;
+  background: rgba(199, 182, 255, 0.08);
+}
+
+.nav-tab--active {
+  color: #14101f;
+  background: linear-gradient(135deg, #ffe36e, #f4d44d);
+  box-shadow: 0 8px 18px -12px rgba(244, 212, 77, 0.75);
+}
+
+.nav-tab--active .icon {
+  color: #14101f;
+}
+
+.role-switch__buttons {
+  background: rgba(20, 16, 32, 0.8);
+  border-color: rgba(199, 182, 255, 0.12);
+}
+
+.role-btn {
+  color: #8d80a9;
+}
+
+.role-btn--active {
+  background: rgba(244, 212, 77, 0.16);
+  color: #ffe98a;
+  box-shadow: inset 0 0 0 1px rgba(244, 212, 77, 0.25);
+}
+
+.user-chip {
+  background: rgba(20, 16, 32, 0.72);
+  border-color: rgba(199, 182, 255, 0.14);
+}
+
+.app-footer {
+  border-top-color: rgba(199, 182, 255, 0.1);
+}
+
+.app-footer .icon {
+  color: #f4d44d;
+}
+
+/* --- Buttons ------------------------------------------------------------ */
+.btn--primary {
+  background: linear-gradient(135deg, #ffe36e 0%, #f4d44d 55%, #e9bd2f 100%);
+  color: #14101f;
+  box-shadow: 0 12px 26px -14px rgba(244, 212, 77, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+.btn--primary:hover:not(:disabled) {
+  box-shadow: 0 18px 34px -14px rgba(244, 212, 77, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.btn--ghost:hover:not(:disabled) {
+  border-color: rgba(199, 182, 255, 0.4);
+  background: rgba(199, 182, 255, 0.07);
+}
+
+.btn--subtle {
+  background: rgba(244, 212, 77, 0.1);
+  border-color: rgba(244, 212, 77, 0.22);
+  color: #ffe98a;
+}
+
+.btn--subtle:hover:not(:disabled) {
+  background: rgba(244, 212, 77, 0.17);
+}
+
+.btn--danger {
+  background: linear-gradient(135deg, #ff9daa 0%, #e9617a 100%);
+  color: #210712;
+  box-shadow: 0 12px 26px -14px rgba(255, 143, 158, 0.7);
+}
+
+.btn--success {
+  background: linear-gradient(135deg, #9bf0c9 0%, #58cf9b 100%);
+  color: #06130d;
+  box-shadow: 0 12px 26px -14px rgba(123, 227, 176, 0.65);
+}
+
+.icon-btn--soft {
+  background: rgba(244, 212, 77, 0.12);
+  color: #ffe98a;
+}
+
+.icon-btn--soft:hover {
+  background: rgba(244, 212, 77, 0.2);
+  color: #fff0b0;
+}
+
+.icon-btn--ghost:hover {
+  background: rgba(199, 182, 255, 0.1);
+}
+
+/* --- Chips, badges and avatars ------------------------------------------ */
+.chip:hover {
+  border-color: rgba(199, 182, 255, 0.35);
+  color: #f0eaff;
+}
+
+.chip--active {
+  background: rgba(244, 212, 77, 0.12);
+  border-color: rgba(244, 212, 77, 0.35);
+  color: #ffe98a;
+}
+
+.chip--active .chip__count {
+  background: rgba(244, 212, 77, 0.18);
+  color: #ffe98a;
+}
+
+.chip__count {
+  background: rgba(199, 182, 255, 0.12);
+  color: #d8d0ec;
+}
+
+.chip--soft {
+  background: rgba(199, 182, 255, 0.08);
+  color: #d8d0ec;
+}
+
+.badge--neutral {
+  background: rgba(199, 182, 255, 0.1);
+  color: #c7b6ff;
+}
+
+.badge--info {
+  color: #bdc9ff;
+}
+
+.badge--warning {
+  color: #ffdf8a;
+}
+
+.badge--primary {
+  color: #ffe98a;
+}
+
+.avatar {
+  border-color: rgba(9, 7, 15, 0.85);
+  background: #2a2240;
+  color: #e4dcff;
+  box-shadow: 0 0 0 1px rgba(199, 182, 255, 0.18);
+}
+
+.avatar--indigo {
+  background: rgba(199, 182, 255, 0.2);
+  color: #e0d6ff;
+}
+
+/* --- Progress ----------------------------------------------------------- */
+.progress__track {
+  background: #251e38;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.progress__fill--primary {
+  background: linear-gradient(90deg, #ffe36e, #e9bd2f);
+}
+
+.progress__fill--success {
+  background: linear-gradient(90deg, #9bf0c9, #58cf9b);
+}
+
+.progress__fill--warning {
+  background: linear-gradient(90deg, #ffe36e, #e9a52f);
+}
+
+.progress__fill--danger {
+  background: linear-gradient(90deg, #ffb3bd, #e9617a);
+}
+
+.progress--over .progress__track {
+  background: #3a1a25;
+}
+
+/* --- Forms -------------------------------------------------------------- */
+.field input,
+.field select,
+.field textarea,
+.toolbar select,
+.filter-row select,
+.sprint-list select,
+.select-inline select {
+  background: #131020;
+  border-color: #3a3052;
+  color: #f6f2ff;
+}
+
+.field input::placeholder,
+.field textarea::placeholder,
+.search-box input::placeholder {
+  color: #6f6388;
+}
+
+.search-box {
+  background: #131020;
+  border-color: #3a3052;
+  color: #8d80a9;
+}
+
+.segmented {
+  background: rgba(20, 16, 32, 0.8);
+  border-color: rgba(199, 182, 255, 0.12);
+}
+
+.segmented button.is-active {
+  background: rgba(244, 212, 77, 0.14);
+  color: #ffe98a;
+}
+
+/* --- Alerts, toasts, empty states --------------------------------------- */
+.alert--info {
+  border-color: rgba(169, 185, 255, 0.24);
+  color: #c3cdff;
+}
+
+.alert--info strong {
+  color: #d3daff;
+}
+
+.alert--success {
+  border-color: rgba(123, 227, 176, 0.24);
+  color: #9df0c4;
+}
+
+.alert--success strong {
+  color: #b6f7d4;
+}
+
+.alert--warning {
+  border-color: rgba(246, 207, 92, 0.26);
+  color: #ffe19a;
+}
+
+.alert--warning strong {
+  color: #ffecb9;
+}
+
+.alert--danger {
+  border-color: rgba(255, 143, 158, 0.26);
+  color: #ffb2bd;
+}
+
+.alert--danger strong {
+  color: #ffc7cf;
+}
+
+.toast {
+  background: linear-gradient(180deg, #1c1630, #110d1e);
+  border-color: rgba(199, 182, 255, 0.16);
+  color: #f6f2ff;
+}
+
+.toast__icon {
+  background: rgba(199, 182, 255, 0.16);
+}
+
+.toast--success .toast__icon {
+  background: #58cf9b;
+  color: #06130d;
+}
+
+.toast--error .toast__icon {
+  background: #ff8f9e;
+  color: #210712;
+}
+
+.toast--warning .toast__icon {
+  background: #f4d44d;
+  color: #14101f;
+}
+
+.toast__close {
+  color: rgba(246, 242, 255, 0.55);
+}
+
+.toast__close:hover {
+  color: #ffe98a;
+}
+
+.empty-state {
+  border-color: rgba(199, 182, 255, 0.22);
+  background: rgba(199, 182, 255, 0.025);
+}
+
+.empty-state__icon {
+  background: rgba(244, 212, 77, 0.1);
+  color: #ffe98a;
+}
+
+/* --- Modal -------------------------------------------------------------- */
+.modal-overlay {
+  background: rgba(3, 2, 8, 0.74);
+  backdrop-filter: blur(9px);
+}
+
+.modal {
+  background: #131020;
+  border-color: rgba(199, 182, 255, 0.16);
+}
+
+.modal__header {
+  background: linear-gradient(180deg, #1b1530, #131020);
+  border-bottom-color: rgba(199, 182, 255, 0.12);
+}
+
+.modal__footer {
+  background: #100d1a;
+  border-top-color: rgba(199, 182, 255, 0.12);
+}
+
+/* --- Login -------------------------------------------------------------- */
+.login-page {
+  background: #07060c;
+}
+
+.login-visual {
+  background:
+    radial-gradient(680px 460px at 16% 6%, rgba(199, 182, 255, 0.26), transparent 62%),
+    radial-gradient(560px 440px at 100% 80%, rgba(244, 212, 77, 0.18), transparent 60%),
+    radial-gradient(700px 500px at 70% 110%, rgba(124, 58, 237, 0.2), transparent 62%),
+    linear-gradient(155deg, #050409 0%, #151026 48%, #0a0711 100%);
+}
+
+.login-visual__glow {
+  background: radial-gradient(circle, rgba(244, 212, 77, 0.26), transparent 68%);
+  animation: themeFloat 16s ease-in-out infinite alternate;
+}
+
+.brand--login .brand__mark {
+  background: linear-gradient(140deg, rgba(255, 227, 110, 0.22), rgba(199, 182, 255, 0.18));
+  border-color: rgba(244, 212, 77, 0.35);
+  color: #ffe98a;
+  box-shadow: 0 0 0 1px rgba(244, 212, 77, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+
+.login-copy .eyebrow {
+  color: #f4d44d;
+}
+
+.login-copy h1 {
+  color: #fbf8ff;
+  text-shadow: 0 0 60px rgba(199, 182, 255, 0.18);
+}
+
+.login-copy p {
+  color: rgba(230, 222, 250, 0.72);
+}
+
+.login-feature {
+  background: rgba(199, 182, 255, 0.06);
+  border-color: rgba(199, 182, 255, 0.14);
+}
+
+.login-feature__icon {
+  background: rgba(244, 212, 77, 0.14);
+  color: #ffe98a;
+}
+
+.login-feature p {
+  color: rgba(230, 222, 250, 0.62);
+}
+
+.login-snapshot {
+  background: rgba(10, 7, 18, 0.6);
+  border-color: rgba(199, 182, 255, 0.2);
+}
+
+.login-snapshot__tag {
+  background: rgba(244, 212, 77, 0.14);
+  color: #ffe98a;
+}
+
+.login-snapshot__bar {
+  background: rgba(199, 182, 255, 0.14);
+}
+
+.login-snapshot__bar span {
+  background: linear-gradient(90deg, #f4d44d, #c7b6ff);
+}
+
+.pulse-dot {
+  background: #7be3b0;
+  box-shadow: 0 0 0 0 rgba(123, 227, 176, 0.55);
+}
+
+.login-panel {
+  background:
+    radial-gradient(620px 360px at 82% 0%, rgba(199, 182, 255, 0.09), transparent 62%),
+    radial-gradient(520px 340px at 10% 100%, rgba(244, 212, 77, 0.06), transparent 60%),
+    #0b0812;
+}
+
+.login-divider {
+  color: #6f6388;
+}
+
+.login-divider::before,
+.login-divider::after {
+  background: rgba(199, 182, 255, 0.14);
+}
+
+.demo-user:hover:not(:disabled) {
+  border-color: rgba(244, 212, 77, 0.45);
+  box-shadow: 0 14px 30px -22px rgba(244, 212, 77, 0.7);
+}
+
+.demo-user:hover .demo-user__action {
+  background: rgba(244, 212, 77, 0.14);
+  color: #ffe98a;
+}
+
+/* --- Panels, stat cards, tables ----------------------------------------- */
+.panel {
+  background: linear-gradient(180deg, rgba(27, 21, 44, 0.92), rgba(17, 13, 28, 0.96));
+  border-color: rgba(199, 182, 255, 0.12);
+  box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(255, 255, 255, 0.025);
+}
+
+.stat-card {
+  background: linear-gradient(180deg, #1a142b, #120e1e);
+  border-color: rgba(199, 182, 255, 0.12);
+}
+
+.stat-card--warning::before {
+  background: #f4d44d;
+}
+
+.data-table td {
+  border-bottom-color: #221b33;
+}
+
+.data-table tbody tr:hover {
+  background: rgba(199, 182, 255, 0.045);
+}
+
+.data-table tbody tr.is-blocked {
+  background: linear-gradient(90deg, rgba(255, 143, 158, 0.07), transparent 55%);
+}
+
+.data-table tbody tr.is-blocked:hover {
+  background: linear-gradient(90deg, rgba(255, 143, 158, 0.11), rgba(199, 182, 255, 0.04) 65%);
+}
+
+/* --- Backlog details ---------------------------------------------------- */
+.dor-detail-row td {
+  background: #0e0b17;
+}
+
+.dor-detail {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.dor-preview {
+  background: #100d1a;
+  border-color: rgba(199, 182, 255, 0.24);
+}
+
+.item-cell__meta > span:not(:last-child)::after,
+.scope-row__meta > span:not(:last-child)::after,
+.impediment-card__meta > span:not(:last-child)::after,
+.retro-card__meta > span:not(:last-child)::after,
+.history-row .muted-text {
+  color: #4c4069;
+}
+
+.recommendation-note {
+  border-color: rgba(244, 212, 77, 0.18);
+}
+
+.recommendation-note__icon {
+  background: rgba(9, 7, 15, 0.35);
+  color: #ffe98a;
+}
+
+.recommendation-note strong {
+  color: #ffe98a;
+}
+
+.recommendation-note p {
+  color: #c0b3e0;
+}
+
+.guide-panel__note {
+  background: rgba(199, 182, 255, 0.045);
+}
+
+/* --- Sprint planning ---------------------------------------------------- */
+.velocity-banner {
+  background:
+    radial-gradient(540px 260px at 88% -20%, rgba(244, 212, 77, 0.22), transparent 60%),
+    radial-gradient(500px 320px at 0% 130%, rgba(199, 182, 255, 0.26), transparent 62%),
+    linear-gradient(120deg, #08060e 0%, #181129 55%, #0c0914 100%);
+  border: 1px solid rgba(199, 182, 255, 0.14);
+  box-shadow: 0 30px 70px -36px rgba(0, 0, 0, 1), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.velocity-banner .eyebrow {
+  color: #f4d44d;
+}
+
+.velocity-bar__track {
+  background: rgba(199, 182, 255, 0.16);
+}
+
+.velocity-bar__track span {
+  background: linear-gradient(90deg, #f4d44d, #c7b6ff);
+}
+
+.velocity-signal {
+  background: rgba(199, 182, 255, 0.07);
+  border-color: rgba(199, 182, 255, 0.14);
+}
+
+.velocity-signal > .icon {
+  color: #ffe98a;
+}
+
+.sprint-choice.is-selected,
+.sprint-list-item.is-selected,
+.story-pick.is-selected {
+  background: rgba(244, 212, 77, 0.07);
+}
+
+.sprint-closed-note {
+  border-color: rgba(123, 227, 176, 0.22);
+  color: #9df0c4;
+}
+
+/* --- Kanban board ------------------------------------------------------- */
+.kanban-column {
+  background: #120e1e;
+  border-color: #251d38;
+}
+
+.kanban-column--in-progress {
+  background: #181126;
+  border-color: #2c2144;
+}
+
+.kanban-column--code-review {
+  background: #1a1229;
+  border-color: #302145;
+}
+
+.kanban-column--done {
+  background: #0f1a17;
+  border-color: #1c332b;
+}
+
+.kanban-column.is-at-limit {
+  box-shadow: inset 0 0 0 1.5px rgba(255, 143, 158, 0.4);
+}
+
+.kanban-column__head {
+  border-bottom-color: rgba(199, 182, 255, 0.1);
+}
+
+.kanban-column--to-do .kanban-column__dot {
+  background: #8d80a9;
+}
+
+.kanban-column--in-progress .kanban-column__dot {
+  background: #f4d44d;
+}
+
+.kanban-column--code-review .kanban-column__dot {
+  background: #c7b6ff;
+}
+
+.kanban-column--done .kanban-column__dot {
+  background: #7be3b0;
+}
+
+.kanban-column__count {
+  background: rgba(199, 182, 255, 0.1);
+  border-color: rgba(199, 182, 255, 0.14);
+  color: #d8d0ec;
+}
+
+.wip-pill {
+  background: rgba(199, 182, 255, 0.1);
+  color: #a89cc4;
+}
+
+.wip-pill--limit {
+  background: rgba(255, 143, 158, 0.16);
+  color: #ffadb8;
+}
+
+.kanban-empty {
+  border-color: rgba(199, 182, 255, 0.2);
+  color: #6f6388;
+}
+
+.kanban-card {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.kanban-card:hover {
+  box-shadow: 0 10px 26px -16px rgba(0, 0, 0, 0.95);
+}
+
+.kanban-card__blocker {
+  color: #ffadb8;
+}
+
+.move-btn:hover:not(:disabled) {
+  border-color: rgba(244, 212, 77, 0.32);
+  color: #ffe98a;
+}
+
+/* --- Impediments -------------------------------------------------------- */
+.impediment-card--breached {
+  border-color: rgba(255, 143, 158, 0.32);
+  background: linear-gradient(90deg, rgba(255, 143, 158, 0.11), #131020 30%);
+}
+
+.impediment-card__rail {
+  background: #f4d44d;
+}
+
+.sla-scale__track {
+  background: linear-gradient(90deg, #1b3a2f, #3a3418 65%, #3d1a25);
+}
+
+.sla-scale__track span {
+  background: rgba(244, 212, 77, 0.55);
+}
+
+/* --- Retrospective ------------------------------------------------------ */
+.retro-column--warning {
+  border-top-color: #f4d44d;
+}
+
+.retro-card {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+
+.retro-card--success {
+  border-left-color: rgba(123, 227, 176, 0.6);
+}
+
+.retro-card--warning {
+  border-left-color: rgba(244, 212, 77, 0.65);
+}
+
+.retro-card--violet {
+  border-left-color: rgba(199, 182, 255, 0.6);
+}
+
+.retro-add {
+  background: rgba(199, 182, 255, 0.035);
+}
+
+/* --- Analytics ---------------------------------------------------------- */
+.chart-tooltip {
+  background: rgba(8, 6, 14, 0.96);
+  border-color: rgba(199, 182, 255, 0.18);
+}
+
+.chart-tooltip > strong {
+  color: #f4d44d;
+}
+
+.chart-tooltip__row > span:nth-child(2),
+.chart-tooltip__row > strong {
+  color: #d8d0ec;
+}
+
+.reliability-row .progress__track {
+  background: #251e38;
+}
+
+.signal-strip__alert {
+  background: rgba(255, 143, 158, 0.1) !important;
+}
+
+.analytics-note {
+  background: linear-gradient(180deg, rgba(27, 21, 44, 0.9), rgba(17, 13, 28, 0.95));
+  border-color: rgba(199, 182, 255, 0.12);
+}
+
+/* --- Ambient motion ----------------------------------------------------- */
+@keyframes themeFloat {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(-48px, 46px, 0) scale(1.16);
+  }
+}
